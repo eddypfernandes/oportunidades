@@ -1,7 +1,22 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-11-28T20:59:57.270Z",
+  "atualizado_em": "2026-11-29T02:07:37.803Z",
   "items": [
+    {
+      "tipo": "Jovem aprendiz",
+      "titulo": "Vagas de Emprego em Brasília - DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
+      "atividades": null,
+      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
+      "jornada_trabalho": null,
+      "salario": "R$1.000",
+      "publicado_em": "2026-11-29",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12261273",
+      "adicionado_em": "2026-11-28T20:59:57.270Z"
+    },
     {
       "tipo": "Estágio",
       "titulo": "Vaga: OPERADOR DE LOJA |BRASILIA",
@@ -19,21 +34,6 @@
     },
     {
       "tipo": "Jovem aprendiz",
-      "titulo": "Vagas de Emprego em Brasília - DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
-      "atividades": null,
-      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": "R$1.000",
-      "publicado_em": "2026-11-28",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12261273",
-      "adicionado_em": "2026-11-28T20:59:57.270Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
       "titulo": "Vagas de Emprego de Técnico de Enfermagem em Brasília - DF",
       "cidade": "Brasília",
       "uf": "DF",
@@ -42,7 +42,7 @@
       "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
       "jornada_trabalho": null,
       "salario": "R$1.000",
-      "publicado_em": "2026-11-28",
+      "publicado_em": "2026-11-29",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vagas-de-tecnico-enfermagem-em-brasilia,-df.aspx",
       "adicionado_em": "2026-11-28T04:20:36.362Z"
@@ -57,7 +57,7 @@
       "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
       "jornada_trabalho": null,
       "salario": "R$1.000",
-      "publicado_em": "2026-11-28",
+      "publicado_em": "2026-11-29",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12259822",
       "adicionado_em": "2026-11-27T22:47:03.057Z"
@@ -72,7 +72,7 @@
       "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
       "jornada_trabalho": null,
       "salario": "R$1.000",
-      "publicado_em": "2026-11-28",
+      "publicado_em": "2026-11-29",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12257430",
       "adicionado_em": "2026-11-27T22:47:03.057Z"
@@ -312,7 +312,7 @@
       "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
       "jornada_trabalho": null,
       "salario": "R$1.000",
-      "publicado_em": "2026-11-28",
+      "publicado_em": "2026-11-29",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12257660",
       "adicionado_em": "2026-11-27T13:57:17.967Z"
