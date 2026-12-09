@@ -1,7 +1,22 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-08T14:26:33.629Z",
+  "atualizado_em": "2026-12-09T01:04:18.697Z",
   "items": [
+    {
+      "tipo": "Jovem aprendiz",
+      "titulo": "Vagas de Emprego de Gerente Comercial em Brasília - DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Recanto das Emas, Lago Norte, Taguatinga, Planaltina, Samambaia, Ceilândia, Lago Sul, Guará",
+      "atividades": null,
+      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
+      "jornada_trabalho": null,
+      "salario": "R$1.000",
+      "publicado_em": "2026-12-09",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vagas-de-gerente-comercial-em-brasilia,-df.aspx",
+      "adicionado_em": "2026-12-09T01:04:18.697Z"
+    },
     {
       "tipo": "Vaga de emprego",
       "titulo": "Vaga VENDEDOR - LOJA na ATACADAO PNEUS | EMPREGARE.com",
