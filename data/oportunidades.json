@@ -1,7 +1,52 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-09T12:49:47.877Z",
+  "atualizado_em": "2026-12-10T03:47:28.061Z",
   "items": [
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga Recepcionista - Dermatologia e Cirurgia Plástica na A KARINI P DE SENA RIBEIRO, CONSULTORIA EMPRESARIAL | EMPREGARE.com",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Taguatinga",
+      "atividades": null,
+      "tipo_vaga": "CLT",
+      "jornada_trabalho": null,
+      "salario": "R$ 2.500",
+      "publicado_em": "2026-12-10",
+      "fonte": "Empregare — Brasília/DF",
+      "link_original": "https://www.empregare.com/pt-br/vaga-recepcionista-dermatologia-e-cirurgia-pl_192044",
+      "adicionado_em": "2026-12-10T03:47:28.061Z"
+    },
+    {
+      "tipo": "Jovem aprendiz",
+      "titulo": "Vagas de Emprego em Brasília - DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
+      "atividades": null,
+      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
+      "jornada_trabalho": null,
+      "salario": "R$1.000",
+      "publicado_em": "2026-12-10",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12293416",
+      "adicionado_em": "2026-12-10T03:47:28.061Z"
+    },
+    {
+      "tipo": "Jovem aprendiz",
+      "titulo": "Vagas de Emprego em Brasília - DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
+      "atividades": null,
+      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
+      "jornada_trabalho": null,
+      "salario": "R$1.000",
+      "publicado_em": "2026-12-10",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12292833",
+      "adicionado_em": "2026-12-10T03:47:28.061Z"
+    },
     {
       "tipo": "Jovem aprendiz",
       "titulo": "Vagas de Emprego de Gerente Comercial em Brasília - DF",
