@@ -1,7 +1,37 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-11T09:47:51.460Z",
+  "atualizado_em": "2026-12-12T02:57:15.976Z",
   "items": [
+    {
+      "tipo": "Jovem aprendiz",
+      "titulo": "Vagas de Emprego em Brasília - DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
+      "atividades": null,
+      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
+      "jornada_trabalho": null,
+      "salario": "R$1.000",
+      "publicado_em": "2026-12-12",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12302718",
+      "adicionado_em": "2026-12-12T02:57:15.976Z"
+    },
+    {
+      "tipo": "Jovem aprendiz",
+      "titulo": "Vagas de Emprego em Brasília - DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
+      "atividades": null,
+      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
+      "jornada_trabalho": null,
+      "salario": "R$1.000",
+      "publicado_em": "2026-12-12",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12301886",
+      "adicionado_em": "2026-12-12T02:57:15.976Z"
+    },
     {
       "tipo": "Jovem aprendiz",
       "titulo": "Vagas de Emprego em Brasília - DF",
@@ -451,156 +481,6 @@
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12292833",
       "adicionado_em": "2026-12-10T03:47:28.061Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vagas de Emprego de Gerente Comercial em Brasília - DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Recanto das Emas, Lago Norte, Taguatinga, Planaltina, Samambaia, Ceilândia, Lago Sul, Guará",
-      "atividades": null,
-      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": "R$1.000",
-      "publicado_em": "2026-12-09",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vagas-de-gerente-comercial-em-brasilia,-df.aspx",
-      "adicionado_em": "2026-12-09T01:04:18.697Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga VENDEDOR - LOJA na ATACADAO PNEUS | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Taguatinga",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 1.748",
-      "publicado_em": "2026-12-08",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-vendedor-loja_191786",
-      "adicionado_em": "2026-12-08T14:26:33.629Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Recepcionista | Clínica Odontológica",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Asa Norte, Asa Sul",
-      "atividades": null,
-      "tipo_vaga": "Temporário – Cobertura de férias (30 dias) Escala: Segunda a sexta-feira (5x2)",
-      "jornada_trabalho": "08h",
-      "salario": "R$ 2.200,00",
-      "publicado_em": "2026-12-08",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-recepcionista-clinica-odontologica-em-distrito-federal__12288921.aspx",
-      "adicionado_em": "2026-12-08T14:26:33.629Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Vendedora",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Asa Norte, Guará II, Guará",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 2.193,00 a R$ 4.000,00",
-      "publicado_em": "2026-12-08",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-vendedora-em-distrito-federal__12287938.aspx",
-      "adicionado_em": "2026-12-08T14:26:33.629Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: [DISTRIBUIÇÃO] VENDEDOR",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Asa Norte, Guará II, Guará",
-      "atividades": null,
-      "tipo_vaga": "CLT / Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": "R$ 2.193,00 a R$ 4.000,00",
-      "publicado_em": "2026-12-08",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-distribuicao-vendedor-em-distrito-federal__12288780.aspx",
-      "adicionado_em": "2026-12-08T14:26:33.629Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Enfermeiro(A) - UTI Oncológica - Asa Sul (DF)",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Asa Sul",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 4.000,00 a R$ 4.700,00",
-      "publicado_em": "2026-12-08",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-enfermeiroa-uti-oncologica-asa-sul-df-em-distrito-federal__12288433.aspx",
-      "adicionado_em": "2026-12-08T14:26:33.629Z"
-    },
-    {
-      "tipo": "Estágio",
-      "titulo": "Vaga: Atendente De Loja (Farmácia)",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Taguatinga, Asa Norte",
-      "atividades": null,
-      "tipo_vaga": "Temporária",
-      "jornada_trabalho": null,
-      "salario": "R$ 1.700,00",
-      "publicado_em": "2026-12-08",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-atendente-loja-farmacia-em-distrito-federal__12288213.aspx",
-      "adicionado_em": "2026-12-08T14:26:33.629Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vagas de Emprego em Brasília - DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
-      "atividades": null,
-      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": "R$1.000",
-      "publicado_em": "2026-12-08",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12288213",
-      "adicionado_em": "2026-12-08T14:26:33.629Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Técnico De Manutenção Jr - Brasilia Asa Norte",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Santa Maria, Asa Norte, Lago Sul",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 1.840,00 a R$ 2.100,00",
-      "publicado_em": "2026-12-08",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-tecnico-manutencao-jr-brasilia-asa-norte-em-distrito-federal__12288120.aspx",
-      "adicionado_em": "2026-12-08T14:26:33.629Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Promotor De Vendas - Brasília/DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Lago Norte, Sudoeste",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 1.626,00",
-      "publicado_em": "2026-12-08",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-promotor-vendas-brasiliadf-em-distrito-federal__12288054.aspx",
-      "adicionado_em": "2026-12-08T14:26:33.629Z"
     }
   ],
   "expiradas": [
@@ -2619,6 +2499,46 @@
     {
       "url": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12288054",
       "expirada_em": "2026-12-11T09:47:51.784Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vagas-de-gerente-comercial-em-brasilia,-df.aspx",
+      "expirada_em": "2026-12-12T02:57:16.313Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-vendedor-loja_191786",
+      "expirada_em": "2026-12-12T02:57:16.313Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-recepcionista-clinica-odontologica-em-distrito-federal__12288921.aspx",
+      "expirada_em": "2026-12-12T02:57:16.313Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-vendedora-em-distrito-federal__12287938.aspx",
+      "expirada_em": "2026-12-12T02:57:16.313Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-distribuicao-vendedor-em-distrito-federal__12288780.aspx",
+      "expirada_em": "2026-12-12T02:57:16.313Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-enfermeiroa-uti-oncologica-asa-sul-df-em-distrito-federal__12288433.aspx",
+      "expirada_em": "2026-12-12T02:57:16.313Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-atendente-loja-farmacia-em-distrito-federal__12288213.aspx",
+      "expirada_em": "2026-12-12T02:57:16.313Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12288213",
+      "expirada_em": "2026-12-12T02:57:16.313Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-tecnico-manutencao-jr-brasilia-asa-norte-em-distrito-federal__12288120.aspx",
+      "expirada_em": "2026-12-12T02:57:16.313Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-promotor-vendas-brasiliadf-em-distrito-federal__12288054.aspx",
+      "expirada_em": "2026-12-12T02:57:16.313Z"
     }
   ]
 }
