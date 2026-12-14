@@ -1,6 +1,6 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-13T23:13:25.764Z",
+  "atualizado_em": "2026-12-14T10:48:53.644Z",
   "items": [
     {
       "tipo": "Vaga de emprego",
@@ -72,7 +72,7 @@
       "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
       "jornada_trabalho": null,
       "salario": "R$1.000",
-      "publicado_em": "2026-12-13",
+      "publicado_em": "2026-12-14",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12302718",
       "adicionado_em": "2026-12-12T02:57:15.976Z"
@@ -87,40 +87,10 @@
       "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
       "jornada_trabalho": null,
       "salario": "R$1.000",
-      "publicado_em": "2026-12-13",
+      "publicado_em": "2026-12-14",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12301886",
       "adicionado_em": "2026-12-12T02:57:15.976Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vagas de Emprego em Brasília - DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
-      "atividades": null,
-      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": "R$1.000",
-      "publicado_em": "2026-12-11",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12299560",
-      "adicionado_em": "2026-12-11T09:47:51.460Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vagas de Emprego em Brasília - DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
-      "atividades": null,
-      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": "R$1.000",
-      "publicado_em": "2026-12-11",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12299126",
-      "adicionado_em": "2026-12-11T09:47:51.460Z"
     }
   ],
   "expiradas": [
@@ -2291,6 +2261,14 @@
     {
       "url": "https://www.infojobs.com.br/vaga-de-operador-flv-asa-sul-em-distrito-federal__12296117.aspx",
       "expirada_em": "2026-12-13T23:13:26.054Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12299560",
+      "expirada_em": "2026-12-14T10:48:53.960Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12299126",
+      "expirada_em": "2026-12-14T10:48:53.960Z"
     }
   ]
 }
