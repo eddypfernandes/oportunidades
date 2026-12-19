@@ -1,6 +1,6 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-19T19:54:44.088Z",
+  "atualizado_em": "2026-12-19T23:04:55.127Z",
   "items": [
     {
       "tipo": "Vaga de emprego",
@@ -9,7 +9,7 @@
       "uf": "DF",
       "localidade": "Santa Maria",
       "atividades": null,
-      "tipo_vaga": null,
+      "tipo_vaga": "Efetiva",
       "jornada_trabalho": null,
       "salario": "R$ 2.000,00",
       "publicado_em": "2026-12-19",
@@ -24,9 +24,9 @@
       "uf": "DF",
       "localidade": "Brasília/DF",
       "atividades": null,
-      "tipo_vaga": null,
+      "tipo_vaga": "CLT",
       "jornada_trabalho": "13h",
-      "salario": "R$ 2.079,00 a R$ 2.080,00",
+      "salario": "R$ 1.619,00",
       "publicado_em": "2026-12-19",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vaga-de-atendente-operador-caixa-brasilia-em-distrito-federal__12321417.aspx",
