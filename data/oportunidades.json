@@ -1,7 +1,37 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-19T15:58:20.197Z",
+  "atualizado_em": "2026-12-19T19:54:44.088Z",
   "items": [
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: Auxiliar De Cozinha E Meio Oficial - Brasília",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Santa Maria",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": null,
+      "salario": "R$ 2.000,00",
+      "publicado_em": "2026-12-19",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-auxiliar-cozinha-meio-oficial-brasilia-em-distrito-federal__12321419.aspx",
+      "adicionado_em": "2026-12-19T19:54:44.088Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: Atendente E Operador De Caixa - Brasília",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Brasília/DF",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": "13h",
+      "salario": "R$ 2.079,00 a R$ 2.080,00",
+      "publicado_em": "2026-12-19",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-atendente-operador-caixa-brasilia-em-distrito-federal__12321417.aspx",
+      "adicionado_em": "2026-12-19T19:54:44.088Z"
+    },
     {
       "tipo": "Jovem aprendiz",
       "titulo": "Vagas de Emprego em Brasília - DF",
@@ -571,36 +601,6 @@
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vagas-de-atendente-vendas-em-brasilia,-df.aspx",
       "adicionado_em": "2026-12-18T05:22:00.598Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vagas de Emprego de Engenheiro em Brasília - DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Santa Maria, Gama",
-      "atividades": null,
-      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": "R$1.000",
-      "publicado_em": "2026-12-19",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vagas-de-engenheiro-em-brasilia,-df.aspx",
-      "adicionado_em": "2026-12-18T05:22:00.598Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Auxiliar de Compras | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 1.621",
-      "publicado_em": "2026-12-17",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-auxiliar-de-compras_192929",
-      "adicionado_em": "2026-12-17T23:59:03.398Z"
     }
   ],
   "expiradas": [
@@ -3147,6 +3147,14 @@
     {
       "url": "https://www.infojobs.com.br/vaga-de-promotor-merchandising-moto-brasilia-em-distrito-federal__12318418.aspx",
       "expirada_em": "2026-12-19T00:33:53.395Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vagas-de-engenheiro-em-brasilia,-df.aspx",
+      "expirada_em": "2026-12-19T19:54:44.386Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-auxiliar-de-compras_192929",
+      "expirada_em": "2026-12-19T19:54:44.386Z"
     }
   ]
 }
