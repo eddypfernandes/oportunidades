@@ -1,7 +1,37 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-20T08:10:22.148Z",
+  "atualizado_em": "2026-12-20T14:35:30.469Z",
   "items": [
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga OPERADOR DE LOJA na SORVETERIA GELATTOS SERVICE LTDA | EMPREGARE.com",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Ceilândia",
+      "atividades": null,
+      "tipo_vaga": "CLT",
+      "jornada_trabalho": null,
+      "salario": "R$ 2.084",
+      "publicado_em": "2026-12-20",
+      "fonte": "Empregare — Brasília/DF",
+      "link_original": "https://www.empregare.com/pt-br/vaga-operador-de-loja-atendimento-vendas-e-op_193058",
+      "adicionado_em": "2026-12-20T14:35:30.469Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga Assistente de Cobrança na SORVETERIA GELATTOS SERVICE LTDA | EMPREGARE.com",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Taguatinga",
+      "atividades": null,
+      "tipo_vaga": "CLT",
+      "jornada_trabalho": null,
+      "salario": null,
+      "publicado_em": "2026-12-20",
+      "fonte": "Empregare — Brasília/DF",
+      "link_original": "https://www.empregare.com/pt-br/vaga-assistente-de-cobranca_193057",
+      "adicionado_em": "2026-12-20T14:35:30.469Z"
+    },
     {
       "tipo": "Vaga de emprego",
       "titulo": "Vaga: Auxiliar De Cozinha E Meio Oficial - Brasília",
@@ -571,36 +601,6 @@
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vaga-de-vendedor-externo-foco-condominos-inicio-imediato-brasilia-df-em-distrito-federal__12318787.aspx",
       "adicionado_em": "2026-12-18T17:01:03.186Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Supervisor (A) De Campo - Brasília",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT / Efetiva",
-      "jornada_trabalho": null,
-      "salario": "R$ 3.235,00",
-      "publicado_em": "2026-12-18",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-supervisor-campo-brasilia-em-distrito-federal__12318748.aspx",
-      "adicionado_em": "2026-12-18T17:01:03.186Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vagas de Emprego de Atendente de Vendas em Brasília - DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
-      "atividades": null,
-      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": "R$1.000",
-      "publicado_em": "2026-12-19",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vagas-de-atendente-vendas-em-brasilia,-df.aspx",
-      "adicionado_em": "2026-12-18T05:22:00.598Z"
     }
   ],
   "expiradas": [
@@ -3155,6 +3155,14 @@
     {
       "url": "https://www.empregare.com/pt-br/vaga-auxiliar-de-compras_192929",
       "expirada_em": "2026-12-19T19:54:44.386Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-supervisor-campo-brasilia-em-distrito-federal__12318748.aspx",
+      "expirada_em": "2026-12-20T14:35:30.704Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vagas-de-atendente-vendas-em-brasilia,-df.aspx",
+      "expirada_em": "2026-12-20T14:35:30.704Z"
     }
   ]
 }
