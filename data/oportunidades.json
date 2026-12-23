@@ -1,7 +1,52 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-22T20:55:42.761Z",
+  "atualizado_em": "2026-12-23T01:28:39.362Z",
   "items": [
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga MECÂNICO na ELETA | EMPREGARE.com",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Brasília/DF",
+      "atividades": null,
+      "tipo_vaga": "CLT",
+      "jornada_trabalho": null,
+      "salario": null,
+      "publicado_em": "2026-12-23",
+      "fonte": "Empregare — Brasília/DF",
+      "link_original": "https://www.empregare.com/pt-br/vaga-mecanico_193300",
+      "adicionado_em": "2026-12-23T01:28:39.362Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga ANALISTA DE PROCESSOS E QUALIDADE na VOX DO BRASIL | EMPREGARE.com",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Taguatinga",
+      "atividades": null,
+      "tipo_vaga": "CLT",
+      "jornada_trabalho": null,
+      "salario": "R$ 2.500",
+      "publicado_em": "2026-12-23",
+      "fonte": "Empregare — Brasília/DF",
+      "link_original": "https://www.empregare.com/pt-br/vaga-analista-de-processos-e-qualidade_193299",
+      "adicionado_em": "2026-12-23T01:28:39.362Z"
+    },
+    {
+      "tipo": "Jovem aprendiz",
+      "titulo": "Vagas de Emprego em Brasília - DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
+      "atividades": null,
+      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
+      "jornada_trabalho": null,
+      "salario": "R$1.000",
+      "publicado_em": "2026-12-23",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12326695",
+      "adicionado_em": "2026-12-22T20:55:42.761Z"
+    },
     {
       "tipo": "Vaga de emprego",
       "titulo": "Vaga Serviços Gerais na BRB SERVIÇOS S.A | EMPREGARE.com",
@@ -150,21 +195,6 @@
       "publicado_em": "2026-12-22",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vaga-de-tecnico-refrigeracao-em-distrito-federal__12326695.aspx",
-      "adicionado_em": "2026-12-22T20:55:42.761Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vagas de Emprego em Brasília - DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
-      "atividades": null,
-      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": "R$1.000",
-      "publicado_em": "2026-12-22",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12326695",
       "adicionado_em": "2026-12-22T20:55:42.761Z"
     },
     {
@@ -327,7 +357,7 @@
       "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
       "jornada_trabalho": null,
       "salario": "R$1.000",
-      "publicado_em": "2026-12-22",
+      "publicado_em": "2026-12-23",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12325096",
       "adicionado_em": "2026-12-22T00:36:25.611Z"
@@ -342,7 +372,7 @@
       "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
       "jornada_trabalho": null,
       "salario": "R$1.000",
-      "publicado_em": "2026-12-22",
+      "publicado_em": "2026-12-23",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12325059",
       "adicionado_em": "2026-12-22T00:36:25.611Z"
@@ -357,7 +387,7 @@
       "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
       "jornada_trabalho": null,
       "salario": "R$1.000",
-      "publicado_em": "2026-12-22",
+      "publicado_em": "2026-12-23",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12324714",
       "adicionado_em": "2026-12-22T00:36:25.611Z"
@@ -570,36 +600,6 @@
       "publicado_em": "2026-12-21",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vaga-de-auxiliar-manipulacao-59_asa-sul-em-distrito-federal__12323727.aspx",
-      "adicionado_em": "2026-12-21T17:58:47.018Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vaga: Auxiliar De Cozinha E Cozinheiro - 59_Asa Sul",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Lago Norte, Lago Sul, Asa Sul",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": "00h",
-      "salario": "R$ 1.621,00",
-      "publicado_em": "2026-12-21",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-auxiliar-cozinha-cozinheiro-59_asa-sul-em-distrito-federal__12323717.aspx",
-      "adicionado_em": "2026-12-21T17:58:47.018Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Repositor De Loja - 59_Asa Sul",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Vicente Pires, Taguatinga, Cruzeiro, Asa Sul",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 1.800,00",
-      "publicado_em": "2026-12-21",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-repositor-loja-59_asa-sul-em-distrito-federal__12323704.aspx",
       "adicionado_em": "2026-12-21T17:58:47.018Z"
     }
   ],
@@ -3375,6 +3375,14 @@
     {
       "url": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12322550",
       "expirada_em": "2026-12-22T20:55:43.017Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-auxiliar-cozinha-cozinheiro-59_asa-sul-em-distrito-federal__12323717.aspx",
+      "expirada_em": "2026-12-23T01:28:39.677Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-repositor-loja-59_asa-sul-em-distrito-federal__12323704.aspx",
+      "expirada_em": "2026-12-23T01:28:39.677Z"
     }
   ]
 }
