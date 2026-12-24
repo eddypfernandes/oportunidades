@@ -1,6 +1,6 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-24T15:46:39.627Z",
+  "atualizado_em": "2026-12-24T20:57:09.936Z",
   "items": [
     {
       "tipo": "Vaga de emprego",
@@ -37,9 +37,9 @@
       "titulo": "Vaga: Encarregado De Facilities",
       "cidade": "Brasília",
       "uf": "DF",
-      "localidade": "Brasília/DF",
+      "localidade": "Jardim Botânico",
       "atividades": null,
-      "tipo_vaga": null,
+      "tipo_vaga": "Temporária",
       "jornada_trabalho": null,
       "salario": "R$ 1.694,00 a R$ 2.400,00",
       "publicado_em": "2026-12-24",
