@@ -1,13 +1,13 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-25T15:47:12.451Z",
+  "atualizado_em": "2026-12-25T20:57:51.155Z",
   "items": [
     {
       "tipo": "Vaga de emprego",
       "titulo": "Vaga: Auxiliar Administrativo",
       "cidade": "Brasília",
       "uf": "DF",
-      "localidade": "Lago Sul, Asa Sul",
+      "localidade": "Lago Sul",
       "atividades": "Auxiliar administrativo para auxiliar nas área de departamento pessoal , financeiro",
       "tipo_vaga": null,
       "jornada_trabalho": null,
@@ -511,96 +511,6 @@
       "fonte": "Empregare — Brasília/DF",
       "link_original": "https://www.empregare.com/pt-br/vaga-analista-de-processos-e-qualidade_193299",
       "adicionado_em": "2026-12-23T01:28:39.362Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vagas de Emprego em Brasília - DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
-      "atividades": null,
-      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": "R$1.000",
-      "publicado_em": "2026-12-23",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12326695",
-      "adicionado_em": "2026-12-22T20:55:42.761Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Serviços Gerais na BRB SERVIÇOS S.A | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 1.687,62",
-      "publicado_em": "2026-12-22",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-servicos-gerais_193291",
-      "adicionado_em": "2026-12-22T20:55:42.761Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Promotor de Vendas - PcD | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Taguatinga",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 1.703",
-      "publicado_em": "2026-12-22",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-promotor-de-vendas_193290",
-      "adicionado_em": "2026-12-22T20:55:42.761Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga ASSISTENTE OPERACIONAL | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Águas Claras",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 1.800",
-      "publicado_em": "2026-12-22",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-assistente-operacional_193193",
-      "adicionado_em": "2026-12-22T20:55:42.761Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Supervisor Comercial na Soma Desenvolvimento Humano | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 3.000",
-      "publicado_em": "2026-12-22",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-supervisor-comercial-telecomunicacoes_193236",
-      "adicionado_em": "2026-12-22T20:55:42.761Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Auxiliar de cozinha na Bio Melt | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 2.100",
-      "publicado_em": "2026-12-22",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-auxiliar-de-cozinha_193280",
-      "adicionado_em": "2026-12-22T20:55:42.761Z"
     }
   ],
   "expiradas": [
@@ -3511,6 +3421,30 @@
     {
       "url": "https://www.infojobs.com.br/vaga-de-operador-estacionamento-sams-asa-norte-df-em-distrito-federal__12327657.aspx",
       "expirada_em": "2026-12-25T15:47:12.722Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12326695",
+      "expirada_em": "2026-12-25T20:57:51.443Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-servicos-gerais_193291",
+      "expirada_em": "2026-12-25T20:57:51.443Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-promotor-de-vendas_193290",
+      "expirada_em": "2026-12-25T20:57:51.443Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-assistente-operacional_193193",
+      "expirada_em": "2026-12-25T20:57:51.443Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-supervisor-comercial-telecomunicacoes_193236",
+      "expirada_em": "2026-12-25T20:57:51.443Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-auxiliar-de-cozinha_193280",
+      "expirada_em": "2026-12-25T20:57:51.443Z"
     }
   ]
 }
