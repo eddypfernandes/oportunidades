@@ -1,6 +1,6 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-25T01:23:22.703Z",
+  "atualizado_em": "2026-12-25T08:11:29.072Z",
   "items": [
     {
       "tipo": "Jovem aprendiz",
@@ -442,7 +442,7 @@
       "titulo": "Vagas de Emprego de Assistente Administrativo em Brasília - DF",
       "cidade": "Brasília",
       "uf": "DF",
-      "localidade": "Lago Norte, Taguatinga, Samambaia, Cruzeiro",
+      "localidade": "Lago Norte, Taguatinga, Samambaia",
       "atividades": null,
       "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
       "jornada_trabalho": null,
