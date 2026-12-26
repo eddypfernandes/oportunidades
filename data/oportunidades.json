@@ -1,6 +1,6 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-26T14:16:59.582Z",
+  "atualizado_em": "2026-12-26T18:55:56.172Z",
   "items": [
     {
       "tipo": "Vaga de emprego",
@@ -316,156 +316,6 @@
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vaga-de-auxiliar-servicos-gerais-em-distrito-federal__12329398.aspx",
       "adicionado_em": "2026-12-23T21:01:13.194Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga RECEPCIONISTA POS VENDA - BYD SIA na DIVISÃO COMÉRCIO DO GRUPO ÁGUIA BRANCA | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "SIA",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": null,
-      "publicado_em": "2026-12-23",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-recepcionista-pos-venda-byd-sia_193327",
-      "adicionado_em": "2026-12-23T15:51:42.085Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga VENDEDORA DE RELACIONAMENTO ROMMANEL - CEILANDIA na ROMMANEL | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Ceilândia",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 2.237,83",
-      "publicado_em": "2026-12-23",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-vendedora-de-relacionamento-rommanel-cei_193326",
-      "adicionado_em": "2026-12-23T15:51:42.085Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Supervisor de Relacionamento ao Cliente | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": null,
-      "publicado_em": "2026-12-23",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-supervisor-de-relacionamento-ao-cliente_193315",
-      "adicionado_em": "2026-12-23T15:51:42.085Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Atendente de Loja - American Cookies na American Cookies | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Taguatinga",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 1.750,68",
-      "publicado_em": "2026-12-23",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-atendente-de-loja-american-cookies_193316",
-      "adicionado_em": "2026-12-23T15:51:42.085Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Assistente De Monitoramento",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT / Efetiva",
-      "jornada_trabalho": null,
-      "salario": "R$ 3.000,00",
-      "publicado_em": "2026-12-23",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-assistente-monitoramento-em-distrito-federal__12329004.aspx",
-      "adicionado_em": "2026-12-23T15:51:42.085Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Farmacêutico(A) Hospitalar",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "Temporária",
-      "jornada_trabalho": null,
-      "salario": "R$ 7.100,00",
-      "publicado_em": "2026-12-23",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-farmaceuticoa-hospitalar-em-distrito-federal__12328835.aspx",
-      "adicionado_em": "2026-12-23T15:51:42.085Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: OPERADOR DE TRATOR",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Asa Sul",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": "07h",
-      "salario": "R$ 1.700,00 a R$ 1.750,00",
-      "publicado_em": "2026-12-23",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-operador-trator-em-distrito-federal__12328782.aspx",
-      "adicionado_em": "2026-12-23T15:51:42.085Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Vendedor",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 1.621,00",
-      "publicado_em": "2026-12-23",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-vendedor-em-distrito-federal__12328060.aspx",
-      "adicionado_em": "2026-12-23T15:51:42.085Z"
-    },
-    {
-      "tipo": "Estágio",
-      "titulo": "Vaga: Engenheiro Mecânico | Elevadores",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": "6h ",
-      "salario": "R$ 1.300,00",
-      "publicado_em": "2026-12-23",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-engenheiro-mecanico-elevadores-em-distrito-federal__12328321.aspx",
-      "adicionado_em": "2026-12-23T15:51:42.085Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Vendedor - Livraria Brasília",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Asa Norte, Guará II, Guará",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 1.969,00",
-      "publicado_em": "2026-12-23",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-vendedor-livraria-brasilia-em-distrito-federal__12328187.aspx",
-      "adicionado_em": "2026-12-23T15:51:42.085Z"
     }
   ],
   "expiradas": [
@@ -3416,6 +3266,46 @@
     {
       "url": "https://www.infojobs.com.br/vaga-de-auxiliar-administrativo-em-distrito-federal__12328118.aspx",
       "expirada_em": "2026-12-26T14:16:59.838Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-recepcionista-pos-venda-byd-sia_193327",
+      "expirada_em": "2026-12-26T18:55:56.491Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-vendedora-de-relacionamento-rommanel-cei_193326",
+      "expirada_em": "2026-12-26T18:55:56.491Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-supervisor-de-relacionamento-ao-cliente_193315",
+      "expirada_em": "2026-12-26T18:55:56.491Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-atendente-de-loja-american-cookies_193316",
+      "expirada_em": "2026-12-26T18:55:56.491Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-assistente-monitoramento-em-distrito-federal__12329004.aspx",
+      "expirada_em": "2026-12-26T18:55:56.491Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-farmaceuticoa-hospitalar-em-distrito-federal__12328835.aspx",
+      "expirada_em": "2026-12-26T18:55:56.491Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-operador-trator-em-distrito-federal__12328782.aspx",
+      "expirada_em": "2026-12-26T18:55:56.491Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-vendedor-em-distrito-federal__12328060.aspx",
+      "expirada_em": "2026-12-26T18:55:56.491Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-engenheiro-mecanico-elevadores-em-distrito-federal__12328321.aspx",
+      "expirada_em": "2026-12-26T18:55:56.491Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-vendedor-livraria-brasilia-em-distrito-federal__12328187.aspx",
+      "expirada_em": "2026-12-26T18:55:56.491Z"
     }
   ]
 }
