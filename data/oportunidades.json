@@ -1,6 +1,6 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-26T01:13:43.729Z",
+  "atualizado_em": "2026-12-26T07:20:50.986Z",
   "items": [
     {
       "tipo": "Vaga de emprego",
@@ -481,36 +481,6 @@
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vaga-de-auxiliar-administrativo-em-distrito-federal__12328118.aspx",
       "adicionado_em": "2026-12-23T07:56:02.888Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga MECÂNICO na ELETA | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": null,
-      "publicado_em": "2026-12-23",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-mecanico_193300",
-      "adicionado_em": "2026-12-23T01:28:39.362Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga ANALISTA DE PROCESSOS E QUALIDADE na VOX DO BRASIL | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Taguatinga",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 2.500",
-      "publicado_em": "2026-12-23",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-analista-de-processos-e-qualidade_193299",
-      "adicionado_em": "2026-12-23T01:28:39.362Z"
     }
   ],
   "expiradas": [
@@ -3445,6 +3415,14 @@
     {
       "url": "https://www.empregare.com/pt-br/vaga-auxiliar-de-cozinha_193280",
       "expirada_em": "2026-12-25T20:57:51.443Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-mecanico_193300",
+      "expirada_em": "2026-12-26T07:20:51.381Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-analista-de-processos-e-qualidade_193299",
+      "expirada_em": "2026-12-26T07:20:51.381Z"
     }
   ]
 }
