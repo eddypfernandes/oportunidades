@@ -1,7 +1,82 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-27T08:53:03.789Z",
+  "atualizado_em": "2026-12-27T16:13:40.917Z",
   "items": [
+    {
+      "tipo": "Estágio",
+      "titulo": "Vaga Estágio Comercial/Pré-Vendas na ALLEVA - ESTÉTICA, SAÚDE & BEM-ESTAR | EMPREGARE.com",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Águas Claras",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": null,
+      "salario": null,
+      "publicado_em": "2026-12-27",
+      "fonte": "Empregare — Brasília/DF",
+      "link_original": "https://www.empregare.com/pt-br/vaga-estagio-comercial-pre-vendas_193422",
+      "adicionado_em": "2026-12-27T16:13:40.917Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: Confeiteira(O) Sênior",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Asa Sul",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": "00h",
+      "salario": "R$ 2.479,00",
+      "publicado_em": "2026-12-27",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-confeiteirao-senior-em-distrito-federal__12331174.aspx",
+      "adicionado_em": "2026-12-27T16:13:40.917Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: Chefe De Confeitaria",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Asa Sul",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": "00h",
+      "salario": "R$ 2.479,00",
+      "publicado_em": "2026-12-27",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-chefe-confeitaria-em-distrito-federal__12331173.aspx",
+      "adicionado_em": "2026-12-27T16:13:40.917Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: Padeiro I",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Brasília/DF",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": null,
+      "salario": "R$ 2.500,00 a R$ 5.000,00",
+      "publicado_em": "2026-12-27",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-padeiro-i-em-distrito-federal__12331172.aspx",
+      "adicionado_em": "2026-12-27T16:13:40.917Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: Atendente",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Brasília/DF",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": "14h",
+      "salario": "R$ 2.500,00 a R$ 3.500,00",
+      "publicado_em": "2026-12-27",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-atendente-em-distrito-federal__12331171.aspx",
+      "adicionado_em": "2026-12-27T16:13:40.917Z"
+    },
     {
       "tipo": "Vaga de emprego",
       "titulo": "Vaga: Atendente De Lanchonete",
@@ -31,96 +106,6 @@
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vaga-de-auxiliar-administrativo-em-distrito-federal__12330894.aspx",
       "adicionado_em": "2026-12-25T15:47:12.451Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vagas de Emprego em Brasília - DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Brazlândia, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Guará, Gama",
-      "atividades": null,
-      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": "R$1.000",
-      "publicado_em": "2026-12-27",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12330533",
-      "adicionado_em": "2026-12-24T15:46:39.627Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Analista de Comunicação na Grupo Seven | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": null,
-      "publicado_em": "2026-12-24",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-analista-de-comunicacao_193412",
-      "adicionado_em": "2026-12-24T15:46:39.627Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Psicólogo Organizacional na Grupo Seven | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Taguatinga",
-      "atividades": null,
-      "tipo_vaga": "Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": null,
-      "publicado_em": "2026-12-24",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-psicologo-organizacional_193411",
-      "adicionado_em": "2026-12-24T15:46:39.627Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Encarregado De Facilities",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Jardim Botânico",
-      "atividades": null,
-      "tipo_vaga": "Temporária",
-      "jornada_trabalho": null,
-      "salario": "R$ 1.694,00 a R$ 2.400,00",
-      "publicado_em": "2026-12-24",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-encarregado-facilities-em-distrito-federal__12330585.aspx",
-      "adicionado_em": "2026-12-24T15:46:39.627Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Supervisor Operacional De Facilities",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 3.500,00",
-      "publicado_em": "2026-12-24",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-supervisor-operacional-facilities-em-distrito-federal__12330569.aspx",
-      "adicionado_em": "2026-12-24T15:46:39.627Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Líder De Equipe De Limpeza",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT / Temporária / Efetiva",
-      "jornada_trabalho": null,
-      "salario": "R$ 2.100,00 a R$ 2.600,00",
-      "publicado_em": "2026-12-24",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-lider-equipe-limpeza-em-distrito-federal__12330533.aspx",
-      "adicionado_em": "2026-12-24T15:46:39.627Z"
     }
   ],
   "expiradas": [
@@ -3163,6 +3148,30 @@
     {
       "url": "https://www.infojobs.com.br/vaga-de-auxiliar-servicos-gerais-em-distrito-federal__12329398.aspx",
       "expirada_em": "2026-12-26T22:51:19.999Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12330533",
+      "expirada_em": "2026-12-27T16:13:41.205Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-analista-de-comunicacao_193412",
+      "expirada_em": "2026-12-27T16:13:41.205Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-psicologo-organizacional_193411",
+      "expirada_em": "2026-12-27T16:13:41.205Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-encarregado-facilities-em-distrito-federal__12330585.aspx",
+      "expirada_em": "2026-12-27T16:13:41.205Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-supervisor-operacional-facilities-em-distrito-federal__12330569.aspx",
+      "expirada_em": "2026-12-27T16:13:41.205Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-lider-equipe-limpeza-em-distrito-federal__12330533.aspx",
+      "expirada_em": "2026-12-27T16:13:41.205Z"
     }
   ]
 }
