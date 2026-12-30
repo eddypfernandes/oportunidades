@@ -1,7 +1,172 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-30T10:46:02.351Z",
+  "atualizado_em": "2026-12-30T18:08:14.477Z",
   "items": [
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga VENDEDOR(A) DE JOIAS (Asa Norte) na Clima Gestão | EMPREGARE.com",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Asa Norte",
+      "atividades": null,
+      "tipo_vaga": "CLT",
+      "jornada_trabalho": null,
+      "salario": "R$ 2.500",
+      "publicado_em": "2026-12-30",
+      "fonte": "Empregare — Brasília/DF",
+      "link_original": "https://www.empregare.com/pt-br/vaga-vendedor-a-de-joias-asa-norte_193642",
+      "adicionado_em": "2026-12-30T18:08:14.477Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga Televendas na HC PNEUS S/A | EMPREGARE.com",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "SIA",
+      "atividades": null,
+      "tipo_vaga": "CLT",
+      "jornada_trabalho": null,
+      "salario": null,
+      "publicado_em": "2026-12-30",
+      "fonte": "Empregare — Brasília/DF",
+      "link_original": "https://www.empregare.com/pt-br/vaga-televendas_193625",
+      "adicionado_em": "2026-12-30T18:08:14.477Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga AUXILIAR DE SERVIÇOS GERAIS na Papelito | EMPREGARE.com",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "SIA",
+      "atividades": null,
+      "tipo_vaga": "CLT",
+      "jornada_trabalho": null,
+      "salario": "R$ 1.783,93",
+      "publicado_em": "2026-12-30",
+      "fonte": "Empregare — Brasília/DF",
+      "link_original": "https://www.empregare.com/pt-br/vaga-auxiliar-de-servicos-gerais_193622",
+      "adicionado_em": "2026-12-30T18:08:14.477Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: Operador De CFTV - Partage Lago Sul",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Santa Maria, Lago Sul",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": null,
+      "salario": "R$ 1.710,00",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-operador-cftv-partage-lago-sul-em-distrito-federal__12338453.aspx",
+      "adicionado_em": "2026-12-30T18:08:14.477Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: ASSISTENTE DE LOJA - BOULEVARD BRASILIA",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Taguatinga, Sobradinho",
+      "atividades": null,
+      "tipo_vaga": "Temporária",
+      "jornada_trabalho": null,
+      "salario": "R$ 1.681,00 a R$ 2.000,00",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-assistente-loja-boulevard-brasilia-em-distrito-federal__12338404.aspx",
+      "adicionado_em": "2026-12-30T18:08:14.477Z"
+    },
+    {
+      "tipo": "Jovem aprendiz",
+      "titulo": "Vagas de Emprego em Brasília - DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Paranoá, Guará, Gama",
+      "atividades": null,
+      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
+      "jornada_trabalho": null,
+      "salario": "R$1.000",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12338404",
+      "adicionado_em": "2026-12-30T18:08:14.477Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: Auxiliar De Depósito - CD DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Lago Sul, Guará",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": null,
+      "salario": "R$ 1.621,00",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-auxiliar-deposito-cd-df-em-distrito-federal__12337994.aspx",
+      "adicionado_em": "2026-12-30T18:08:14.477Z"
+    },
+    {
+      "tipo": "Jovem aprendiz",
+      "titulo": "Vagas de Emprego em Brasília - DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Paranoá, Guará, Gama",
+      "atividades": null,
+      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
+      "jornada_trabalho": null,
+      "salario": "R$1.000",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12337994",
+      "adicionado_em": "2026-12-30T18:08:14.477Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: Supervisor De Operações",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Brasília/DF",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": null,
+      "salario": "R$ 4.000,00 a R$ 5.000,00",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-supervisor-operacoes-em-distrito-federal__12337949.aspx",
+      "adicionado_em": "2026-12-30T18:08:14.477Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: ENCARREGADO SERVIÇOS GERAIS",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Brasília/DF",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": null,
+      "salario": "R$ 2.554,00",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-encarregado-servicos-gerais-em-distrito-federal__12337948.aspx",
+      "adicionado_em": "2026-12-30T18:08:14.477Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: Assistente Adm Com Foco Em Logística / Transporte - Temporário",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Gama",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": null,
+      "salario": "R$ 2.559,00",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-assistente-adm-foco-logistica-transporte-temporario-em-distrito-federal__12337650.aspx",
+      "adicionado_em": "2026-12-30T18:08:14.477Z"
+    },
     {
       "tipo": "Jovem aprendiz",
       "titulo": "Vagas de Emprego em Paranoá - DF",
@@ -436,171 +601,6 @@
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vaga-de-auxiliar-limpeza-cozinha-noturno-outback-pier-21-em-distrito-federal__12334603.aspx",
       "adicionado_em": "2026-12-29T16:53:39.904Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Atendente De Restaurante (Noturno) - Outback Pier 21",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Taguatinga, Asa Norte, Asa Sul",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 1.700,00 a R$ 1.900,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-atendente-restaurante-noturno-outback-pier-21-em-distrito-federal__12334596.aspx",
-      "adicionado_em": "2026-12-29T16:53:39.904Z"
-    },
-    {
-      "tipo": "Estágio",
-      "titulo": "Vaga: TÉCNICO DE ALARME E CFTV - DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 1.400,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-tecnico-alarme-cftv-df-em-distrito-federal__12334493.aspx",
-      "adicionado_em": "2026-12-29T08:28:13.127Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vagas de Emprego de Supervisor Comercial em Brasília - DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Santa Maria, Taguatinga, Samambaia, Ceilândia, Lago Sul, Guará",
-      "atividades": null,
-      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": "R$1.000",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vagas-de-supervisor-comercial-em-brasilia,-df.aspx",
-      "adicionado_em": "2026-12-29T01:22:22.765Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Assistente BackOffice na Cidadania4u | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Águas Claras",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 1.964,99",
-      "publicado_em": "2026-12-28",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-assistente-backoffice_193459",
-      "adicionado_em": "2026-12-28T17:23:14.191Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Videomaker Pleno | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Taguatinga",
-      "atividades": null,
-      "tipo_vaga": "Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": null,
-      "publicado_em": "2026-12-28",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-videomaker-pleno_193435",
-      "adicionado_em": "2026-12-28T17:23:14.191Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga VENDEDOR com EXPERIÊNCIA em Loja de Materiais para Construção na Obralar casa e construção | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Taguatinga",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 3.000",
-      "publicado_em": "2026-12-28",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-vendedor-com-experiencia-em-loja-de-mate_193455",
-      "adicionado_em": "2026-12-28T17:23:14.191Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga AUXILIAR DE DEPÓSITO com EXPERIÊNCIA em Loja de Materiais para Construção na Obralar casa e construção | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Taguatinga",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 1.806",
-      "publicado_em": "2026-12-28",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-auxiliar-de-deposito-com-experiencia-em-_193456",
-      "adicionado_em": "2026-12-28T17:23:14.191Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga JORNALISTA/REPÓRTER MULTIMIDIA na Sindireceita | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 4.468,99",
-      "publicado_em": "2026-12-28",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-jornalista-reporter-multimidia_193449",
-      "adicionado_em": "2026-12-28T17:23:14.191Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Social Media na Sindireceita | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 3.800",
-      "publicado_em": "2026-12-28",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-social-media_193451",
-      "adicionado_em": "2026-12-28T17:23:14.191Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Farmacêutico 2 na DROGARIAS BRASIL PHARMA | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Taguatinga",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 2.200",
-      "publicado_em": "2026-12-28",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-farmaceutico-2_193448",
-      "adicionado_em": "2026-12-28T17:23:14.191Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Consultor Comercial - Júnior – Closer",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Vicente Pires, Asa Norte",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 2.175,00 a R$ 2.176,00",
-      "publicado_em": "2026-12-28",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-consultor-comercial-junior-closer-em-distrito-federal__12331254.aspx",
-      "adicionado_em": "2026-12-28T17:23:14.191Z"
     }
   ],
   "expiradas": [
@@ -3751,6 +3751,50 @@
     {
       "url": "https://www.infojobs.com.br/vaga-de-professor-ginastica-bluefit-asa-norte-df-em-distrito-federal__12332726.aspx",
       "expirada_em": "2026-12-30T10:46:02.707Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-atendente-restaurante-noturno-outback-pier-21-em-distrito-federal__12334596.aspx",
+      "expirada_em": "2026-12-30T18:08:14.919Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-tecnico-alarme-cftv-df-em-distrito-federal__12334493.aspx",
+      "expirada_em": "2026-12-30T18:08:14.919Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vagas-de-supervisor-comercial-em-brasilia,-df.aspx",
+      "expirada_em": "2026-12-30T18:08:14.919Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-assistente-backoffice_193459",
+      "expirada_em": "2026-12-30T18:08:14.919Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-videomaker-pleno_193435",
+      "expirada_em": "2026-12-30T18:08:14.919Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-vendedor-com-experiencia-em-loja-de-mate_193455",
+      "expirada_em": "2026-12-30T18:08:14.919Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-auxiliar-de-deposito-com-experiencia-em-_193456",
+      "expirada_em": "2026-12-30T18:08:14.919Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-jornalista-reporter-multimidia_193449",
+      "expirada_em": "2026-12-30T18:08:14.919Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-social-media_193451",
+      "expirada_em": "2026-12-30T18:08:14.919Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-farmaceutico-2_193448",
+      "expirada_em": "2026-12-30T18:08:14.919Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-consultor-comercial-junior-closer-em-distrito-federal__12331254.aspx",
+      "expirada_em": "2026-12-30T18:08:14.919Z"
     }
   ]
 }
