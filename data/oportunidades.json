@@ -1,7 +1,127 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-30T18:08:14.477Z",
+  "atualizado_em": "2026-12-30T23:41:53.402Z",
   "items": [
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga Auxiliar de Compras na GRID ENGENHARIA | EMPREGARE.com",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Lago Sul",
+      "atividades": null,
+      "tipo_vaga": "CLT",
+      "jornada_trabalho": null,
+      "salario": "R$ 2.084,20",
+      "publicado_em": "2026-12-30",
+      "fonte": "Empregare — Brasília/DF",
+      "link_original": "https://www.empregare.com/pt-br/vaga-auxiliar-de-compras_193663",
+      "adicionado_em": "2026-12-30T23:41:53.402Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga REPOSITOR DE HORTIFRUITI na SUPER VENDAS | EMPREGARE.com",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Gama",
+      "atividades": null,
+      "tipo_vaga": "CLT",
+      "jornada_trabalho": null,
+      "salario": "R$ 1.800",
+      "publicado_em": "2026-12-30",
+      "fonte": "Empregare — Brasília/DF",
+      "link_original": "https://www.empregare.com/pt-br/vaga-repositor-de-hortifruiti_193662",
+      "adicionado_em": "2026-12-30T23:41:53.402Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: Promotor De Vendas Atacado",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Asa Norte",
+      "atividades": null,
+      "tipo_vaga": "CLT / Efetiva / Pessoa jurídica (PJ)",
+      "jornada_trabalho": null,
+      "salario": "R$ 5.000,00",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-promotor-vendas-atacado-em-distrito-federal__12339179.aspx",
+      "adicionado_em": "2026-12-30T23:41:53.402Z"
+    },
+    {
+      "tipo": "Jovem aprendiz",
+      "titulo": "Vagas de Emprego em Brasília - DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Paranoá, Guará, Gama",
+      "atividades": null,
+      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
+      "jornada_trabalho": null,
+      "salario": "R$1.000",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12339179",
+      "adicionado_em": "2026-12-30T23:41:53.402Z"
+    },
+    {
+      "tipo": "Jovem aprendiz",
+      "titulo": "Vaga: APRENDIZ REPOSITOR (A) DE MERCADORIAS",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Asa Norte, Lago Sul",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": null,
+      "salario": "R$ 1.700,00",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-aprendiz-repositor-mercadorias-em-distrito-federal__12339150.aspx",
+      "adicionado_em": "2026-12-30T23:41:53.402Z"
+    },
+    {
+      "tipo": "Jovem aprendiz",
+      "titulo": "Vagas de Emprego em Brasília - DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Paranoá, Guará, Gama",
+      "atividades": null,
+      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
+      "jornada_trabalho": null,
+      "salario": "R$1.000",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12339150",
+      "adicionado_em": "2026-12-30T23:41:53.402Z"
+    },
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga: Encarregado De Operações - DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Santa Maria",
+      "atividades": null,
+      "tipo_vaga": null,
+      "jornada_trabalho": null,
+      "salario": "R$ 1.600,00 a R$ 19.000,00",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vaga-de-encarregado-operacoes-df-em-distrito-federal__12339062.aspx",
+      "adicionado_em": "2026-12-30T23:41:53.402Z"
+    },
+    {
+      "tipo": "Jovem aprendiz",
+      "titulo": "Vagas de Emprego em Brasília - DF",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Paranoá, Guará, Gama",
+      "atividades": null,
+      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
+      "jornada_trabalho": null,
+      "salario": "R$1.000",
+      "publicado_em": "2026-12-30",
+      "fonte": "InfoJobs — Brasília/DF",
+      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12339062",
+      "adicionado_em": "2026-12-30T23:41:53.402Z"
+    },
     {
       "tipo": "Vaga de emprego",
       "titulo": "Vaga VENDEDOR(A) DE JOIAS (Asa Norte) na Clima Gestão | EMPREGARE.com",
@@ -129,9 +249,9 @@
       "uf": "DF",
       "localidade": "Brasília/DF",
       "atividades": null,
-      "tipo_vaga": null,
+      "tipo_vaga": "Temporária / Efetiva",
       "jornada_trabalho": null,
-      "salario": "R$ 4.000,00 a R$ 5.000,00",
+      "salario": "R$ 4.500,00",
       "publicado_em": "2026-12-30",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vaga-de-supervisor-operacoes-em-distrito-federal__12337949.aspx",
@@ -146,7 +266,7 @@
       "atividades": null,
       "tipo_vaga": null,
       "jornada_trabalho": null,
-      "salario": "R$ 2.554,00",
+      "salario": "R$ 2.405,00 a R$ 2.886,00",
       "publicado_em": "2026-12-30",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vaga-de-encarregado-servicos-gerais-em-distrito-federal__12337948.aspx",
@@ -480,126 +600,6 @@
       "publicado_em": "2026-12-29",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vaga-de-auxiliar-limpeza-em-distrito-federal__12335684.aspx",
-      "adicionado_em": "2026-12-29T16:53:39.904Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Ajudante De Produção",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 2.153,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-ajudante-producao-em-distrito-federal__12335614.aspx",
-      "adicionado_em": "2026-12-29T16:53:39.904Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Repositor De Bicicletas (Utilizando Carro)",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Santa Maria, Lago Sul",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 1.710,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-repositor-bicicletas-utilizando-carro-em-distrito-federal__12335332.aspx",
-      "adicionado_em": "2026-12-29T16:53:39.904Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Técnico De Enfermagem- (Experiência Com Radiologia)",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Asa Sul",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": "6 horas ",
-      "salario": "R$ 2.000,00 a R$ 2.250,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-tecnico-enfermagem-experiencia-radiologia-em-distrito-federal__12335295.aspx",
-      "adicionado_em": "2026-12-29T16:53:39.904Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: AUXILIAR DE SERVIÇOS GERAIS/COPA BRASILIA",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 2.367,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-auxiliar-servicos-geraiscopa-brasilia-em-distrito-federal__12334916.aspx",
-      "adicionado_em": "2026-12-29T16:53:39.904Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: AJUDANTE DE PIZZAIOLO - DF BRASÍLIA",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Asa Sul",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 2.110,00 a R$ 2.350,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-ajudante-pizzaiolo-df-brasilia-em-distrito-federal__12334862.aspx",
-      "adicionado_em": "2026-12-29T16:53:39.904Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vaga: Ajudante De Cozinha - Produção, Organização, Manipulação De Alimento, Check List",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Lago Norte",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 1.900,00 a R$ 2.050,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-ajudante-cozinha-producao,-organizacao,-em-distrito-federal__12334828.aspx",
-      "adicionado_em": "2026-12-29T16:53:39.904Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vaga: Auxiliar De Cozinha Linha Quente (Noturno) - Outback Pier 21",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Asa Sul",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": "00h",
-      "salario": "R$ 1.621,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-auxiliar-cozinha-linha-quente-noturno-outback-pier-21-em-distrito-federal__12334749.aspx",
-      "adicionado_em": "2026-12-29T16:53:39.904Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Auxiliar De Limpeza Cozinha (Noturno) - Outback Pier 21",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Taguatinga, Asa Sul",
-      "atividades": null,
-      "tipo_vaga": "CLT (Efetivo) ?? Ramo de atividade: PRODUTOS PET ?? Cargo: Auxiliar de Limpeza ??",
-      "jornada_trabalho": null,
-      "salario": "R$ 1.736,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-auxiliar-limpeza-cozinha-noturno-outback-pier-21-em-distrito-federal__12334603.aspx",
       "adicionado_em": "2026-12-29T16:53:39.904Z"
     }
   ],
@@ -3795,6 +3795,38 @@
     {
       "url": "https://www.infojobs.com.br/vaga-de-consultor-comercial-junior-closer-em-distrito-federal__12331254.aspx",
       "expirada_em": "2026-12-30T18:08:14.919Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-ajudante-producao-em-distrito-federal__12335614.aspx",
+      "expirada_em": "2026-12-30T23:41:53.797Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-repositor-bicicletas-utilizando-carro-em-distrito-federal__12335332.aspx",
+      "expirada_em": "2026-12-30T23:41:53.797Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-tecnico-enfermagem-experiencia-radiologia-em-distrito-federal__12335295.aspx",
+      "expirada_em": "2026-12-30T23:41:53.797Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-auxiliar-servicos-geraiscopa-brasilia-em-distrito-federal__12334916.aspx",
+      "expirada_em": "2026-12-30T23:41:53.797Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-ajudante-pizzaiolo-df-brasilia-em-distrito-federal__12334862.aspx",
+      "expirada_em": "2026-12-30T23:41:53.797Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-ajudante-cozinha-producao,-organizacao,-em-distrito-federal__12334828.aspx",
+      "expirada_em": "2026-12-30T23:41:53.797Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-auxiliar-cozinha-linha-quente-noturno-outback-pier-21-em-distrito-federal__12334749.aspx",
+      "expirada_em": "2026-12-30T23:41:53.797Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-auxiliar-limpeza-cozinha-noturno-outback-pier-21-em-distrito-federal__12334603.aspx",
+      "expirada_em": "2026-12-30T23:41:53.797Z"
     }
   ]
 }
