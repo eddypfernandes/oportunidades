@@ -1,7 +1,22 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2026-12-31T03:58:48.310Z",
+  "atualizado_em": "2026-12-31T12:21:26.587Z",
   "items": [
+    {
+      "tipo": "Vaga de emprego",
+      "titulo": "Vaga Analista Administrativo PL na DIVISÃO COMÉRCIO DO GRUPO ÁGUIA BRANCA | EMPREGARE.com",
+      "cidade": "Brasília",
+      "uf": "DF",
+      "localidade": "Brasília/DF",
+      "atividades": null,
+      "tipo_vaga": "CLT",
+      "jornada_trabalho": null,
+      "salario": null,
+      "publicado_em": "2026-12-31",
+      "fonte": "Empregare — Brasília/DF",
+      "link_original": "https://www.empregare.com/pt-br/vaga-analista-administrativo-pl_193674",
+      "adicionado_em": "2026-12-31T12:21:26.587Z"
+    },
     {
       "tipo": "Jovem aprendiz",
       "titulo": "Vagas de Emprego em Brasília - DF",
@@ -585,21 +600,6 @@
       "publicado_em": "2026-12-29",
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/vaga-de-vendedor-externo-grande-brasiliadf-em-distrito-federal__12335919.aspx",
-      "adicionado_em": "2026-12-29T16:53:39.904Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Auxiliar De Limpeza",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Taguatinga, Asa Sul",
-      "atividades": null,
-      "tipo_vaga": "CLT (Efetivo) ?? Ramo de atividade: PRODUTOS PET ?? Cargo: Auxiliar de Limpeza ??",
-      "jornada_trabalho": null,
-      "salario": "R$ 1.744,00 a R$ 1.862,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-auxiliar-limpeza-em-distrito-federal__12335684.aspx",
       "adicionado_em": "2026-12-29T16:53:39.904Z"
     }
   ],
@@ -3827,6 +3827,10 @@
     {
       "url": "https://www.infojobs.com.br/vaga-de-auxiliar-limpeza-cozinha-noturno-outback-pier-21-em-distrito-federal__12334603.aspx",
       "expirada_em": "2026-12-30T23:41:53.797Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-auxiliar-limpeza-em-distrito-federal__12335684.aspx",
+      "expirada_em": "2026-12-31T12:21:26.964Z"
     }
   ]
 }
