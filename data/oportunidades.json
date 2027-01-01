@@ -1,6 +1,6 @@
 {
   "versao_estrutura": 4,
-  "atualizado_em": "2027-01-01T17:27:09.955Z",
+  "atualizado_em": "2027-01-01T22:58:42.531Z",
   "items": [
     {
       "tipo": "Jovem aprendiz",
@@ -406,126 +406,6 @@
       "fonte": "InfoJobs — Brasília/DF",
       "link_original": "https://www.infojobs.com.br/empregos-em-paranoa,-df.aspx",
       "adicionado_em": "2026-12-30T10:46:02.351Z"
-    },
-    {
-      "tipo": "Jovem aprendiz",
-      "titulo": "Vagas de Emprego em Brasília - DF",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Núcleo Bandeirante, Recanto das Emas, Candangolândia, Candangolândia, São Sebastião, Riacho Fundo, Santa Maria, Lago Norte, Taguatinga, Planaltina, Sobradinho, Samambaia, Ceilândia, Lago Sul, Cruzeiro, Paranoá, Guará, Gama",
-      "atividades": null,
-      "tipo_vaga": "CLT / Temporária / Efetiva / Pessoa jurídica (PJ)",
-      "jornada_trabalho": null,
-      "salario": "R$1.000",
-      "publicado_em": "2026-12-31",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12336651",
-      "adicionado_em": "2026-12-29T22:47:38.480Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga Operador de Atendimento na CENTRO COOPERATIVO SICOOB | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": null,
-      "publicado_em": "2026-12-29",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-operador-de-atendimento_193594",
-      "adicionado_em": "2026-12-29T22:47:38.480Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga ANALISTA DE MARKETING na Grupo Seven | EMPREGARE.com",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": "CLT",
-      "jornada_trabalho": null,
-      "salario": "R$ 3.100",
-      "publicado_em": "2026-12-29",
-      "fonte": "Empregare — Brasília/DF",
-      "link_original": "https://www.empregare.com/pt-br/vaga-analista-de-marketing_193583",
-      "adicionado_em": "2026-12-29T22:47:38.480Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Coordenador (A) De Convênios - Ramo Educacional",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Asa Sul",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 3.350,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-coordenador-convenios-ramo-educacional-em-distrito-federal__12337157.aspx",
-      "adicionado_em": "2026-12-29T22:47:38.480Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Recepcionista - Clínica Médica | Convênios",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Plano Piloto, Asa Norte, Lago Sul",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 2.000,00 a R$ 2.300,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-recepcionista-clinica-medica-convenios-em-distrito-federal__12336918.aspx",
-      "adicionado_em": "2026-12-29T22:47:38.480Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Promotor De Vendas De Patinetes",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Riacho Fundo, Lago Norte",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 1.622,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-promotor-vendas-patinetes-em-distrito-federal__12336847.aspx",
-      "adicionado_em": "2026-12-29T22:47:38.480Z"
-    },
-    {
-      "tipo": "Vaga de emprego",
-      "titulo": "Vaga: Operador (A) De Estacionamento - Partage Lago Sul",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Lago Sul",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 1.710,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-operador-estacionamento-partage-lago-sul-em-distrito-federal__12336651.aspx",
-      "adicionado_em": "2026-12-29T22:47:38.480Z"
-    },
-    {
-      "tipo": "Estágio",
-      "titulo": "Vaga: Operador(A) De Loja - Parkshopping Brasília",
-      "cidade": "Brasília",
-      "uf": "DF",
-      "localidade": "Brasília/DF",
-      "atividades": null,
-      "tipo_vaga": null,
-      "jornada_trabalho": null,
-      "salario": "R$ 1.681,00",
-      "publicado_em": "2026-12-29",
-      "fonte": "InfoJobs — Brasília/DF",
-      "link_original": "https://www.infojobs.com.br/vaga-de-operadora-loja-parkshopping-brasilia-em-distrito-federal__12336314.aspx",
-      "adicionado_em": "2026-12-29T22:47:38.480Z"
     }
   ],
   "expiradas": [
@@ -3800,6 +3680,38 @@
     {
       "url": "https://www.empregare.com/pt-br/vaga-servicos-gerais-noroeste-e-saan_193549",
       "expirada_em": "2027-01-01T17:27:10.272Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vagas-g-p-em-brasilia%2C-df.aspx#collapse12336651",
+      "expirada_em": "2027-01-01T22:58:42.826Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-operador-de-atendimento_193594",
+      "expirada_em": "2027-01-01T22:58:42.826Z"
+    },
+    {
+      "url": "https://www.empregare.com/pt-br/vaga-analista-de-marketing_193583",
+      "expirada_em": "2027-01-01T22:58:42.826Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-coordenador-convenios-ramo-educacional-em-distrito-federal__12337157.aspx",
+      "expirada_em": "2027-01-01T22:58:42.826Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-recepcionista-clinica-medica-convenios-em-distrito-federal__12336918.aspx",
+      "expirada_em": "2027-01-01T22:58:42.826Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-promotor-vendas-patinetes-em-distrito-federal__12336847.aspx",
+      "expirada_em": "2027-01-01T22:58:42.826Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-operador-estacionamento-partage-lago-sul-em-distrito-federal__12336651.aspx",
+      "expirada_em": "2027-01-01T22:58:42.826Z"
+    },
+    {
+      "url": "https://www.infojobs.com.br/vaga-de-operadora-loja-parkshopping-brasilia-em-distrito-federal__12336314.aspx",
+      "expirada_em": "2027-01-01T22:58:42.826Z"
     }
   ]
 }
